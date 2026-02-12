@@ -1,45 +1,63 @@
-'use client'
+"use client";
 
-import { easeIn, easeInOut, motion } from 'framer-motion'
-import { ArrowDown, Github, Mail, Instagram, Sparkles, Rocket, Star, InfinityIcon } from 'lucide-react'
-import { useLanguage } from '@/contexts/LanguageContext'
+import { easeIn, easeInOut, motion } from "framer-motion";
+import {
+  ArrowDown,
+  Github,
+  Mail,
+  Instagram,
+  Sparkles,
+  Rocket,
+  Star,
+  InfinityIcon,
+} from "lucide-react";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 const Hero = () => {
-  const { t } = useLanguage()
-  
+  const { t } = useLanguage();
+
   const scrollToAbout = () => {
-    const element = document.querySelector('#about')
+    const element = document.querySelector("#about");
     if (element) {
-      element.scrollIntoView({ behavior: 'smooth' })
+      element.scrollIntoView({ behavior: "smooth" });
     }
-  }
+  };
 
   const handleContactClick = () => {
-    const element = document.querySelector('#contact')
+    const element = document.querySelector("#contact");
     if (element) {
-      element.scrollIntoView({ behavior: 'smooth' })
+      element.scrollIntoView({ behavior: "smooth" });
     }
-  }
+  };
 
   return (
-    <section id="home" className="min-h-screen flex items-center justify-center relative overflow-hidden pt-20 md:pt-24 scroll-mt-24">
+    <section
+      id="home"
+      className="min-h-screen flex items-center justify-center relative overflow-hidden pt-20 md:pt-24 scroll-mt-24"
+    >
       {/* Modern Background Design */}
       <div className="absolute inset-0 bg-gradient-to-br from-base-50 via-base-100 to-base-200"></div>
-      
+
       {/* Enhanced Geometric Pattern Overlay */}
       <div className="absolute inset-0 opacity-10">
         <div className="absolute top-0 left-0 w-full h-full">
           {/* Grid Pattern */}
-          <div className="absolute inset-0" style={{
-            backgroundImage: `radial-gradient(circle at 1px 1px, rgba(0, 155, 142, 0.12) 1px, transparent 0)`,
-            backgroundSize: '40px 40px'
-          }}></div>
-          
+          <div
+            className="absolute inset-0"
+            style={{
+              backgroundImage: `radial-gradient(circle at 1px 1px, rgba(0, 155, 142, 0.12) 1px, transparent 0)`,
+              backgroundSize: "40px 40px",
+            }}
+          ></div>
+
           {/* Diagonal Lines */}
-          <div className="absolute inset-0" style={{
-            backgroundImage: `linear-gradient(45deg, transparent 40%, rgba(41, 171, 135, 0.1) 50%, transparent 60%)`,
-            backgroundSize: '100px 100px'
-          }}></div>
+          <div
+            className="absolute inset-0"
+            style={{
+              backgroundImage: `linear-gradient(45deg, transparent 40%, rgba(41, 171, 135, 0.1) 50%, transparent 60%)`,
+              backgroundSize: "100px 100px",
+            }}
+          ></div>
         </div>
       </div>
 
@@ -47,55 +65,55 @@ const Hero = () => {
       <div className="absolute inset-0 overflow-hidden">
         {/* Large Circle */}
         <motion.div
-          animate={{ 
-            y: [0, -20, 0]
+          animate={{
+            y: [0, -20, 0],
           }}
-          transition={{ 
-            duration: 8, 
-            repeat: Infinity, 
-            ease: "easeInOut" 
+          transition={{
+            duration: 8,
+            repeat: Infinity,
+            ease: "easeInOut",
           }}
           className="absolute top-20 right-20 w-96 h-96 bg-gradient-to-br from-primary-400/20 to-secondary-400/20 rounded-full blur-3xl"
         ></motion.div>
-        
+
         {/* Medium Circle */}
         <motion.div
-          animate={{ 
-            y: [0, 30, 0]
+          animate={{
+            y: [0, 30, 0],
           }}
-          transition={{ 
-            duration: 10, 
-            repeat: Infinity, 
+          transition={{
+            duration: 10,
+            repeat: Infinity,
             ease: "easeInOut",
-            delay: 2
+            delay: 2,
           }}
           className="absolute bottom-20 left-20 w-64 h-64 bg-gradient-to-br from-secondary-400/20 to-accent-400/20 rounded-full blur-3xl"
         ></motion.div>
-        
+
         {/* Small Circle */}
         <motion.div
-          animate={{ 
+          animate={{
             y: [0, -15, 0],
-            x: [0, 10, 0]
+            x: [0, 10, 0],
           }}
-          transition={{ 
-            duration: 4, 
-            repeat: Infinity, 
+          transition={{
+            duration: 4,
+            repeat: Infinity,
             ease: "easeInOut",
-            delay: 1
+            delay: 1,
           }}
           className="absolute top-1/2 left-1/3 w-32 h-32 bg-gradient-to-br from-accent-400/20 to-primary-400/20 rounded-full blur-2xl"
         ></motion.div>
 
         {/* Floating Stars */}
         <motion.div
-          animate={{ 
-            y: [0, -10, 0]
+          animate={{
+            y: [0, -10, 0],
           }}
-          transition={{ 
-            duration: 4, 
-            repeat: Infinity, 
-            ease: "easeInOut" 
+          transition={{
+            duration: 4,
+            repeat: Infinity,
+            ease: "easeInOut",
           }}
           className="absolute top-1/4 right-1/4"
         >
@@ -103,14 +121,14 @@ const Hero = () => {
         </motion.div>
 
         <motion.div
-          animate={{ 
-            y: [0, 15, 0]
+          animate={{
+            y: [0, 15, 0],
           }}
-          transition={{ 
-            duration: 4.8, 
-            repeat: Infinity, 
+          transition={{
+            duration: 4.8,
+            repeat: Infinity,
             ease: "easeInOut",
-            delay: 1
+            delay: 1,
           }}
           className="absolute bottom-1/3 left-1/4"
         >
@@ -120,7 +138,7 @@ const Hero = () => {
 
       {/* Gradient Overlay for Depth */}
       <div className="absolute inset-0 bg-gradient-to-t from-base-100/80 via-transparent to-transparent"></div>
-      
+
       <div className="container-custom relative z-10">
         <div className="text-center max-w-6xl mx-auto">
           {/* Enhanced Main Heading with Better Typography */}
@@ -130,59 +148,54 @@ const Hero = () => {
             transition={{ duration: 0.8 }}
             className="mb-8"
           >
-            <motion.h1
-              className="text-5xl md:text-7xl lg:text-8xl font-black mb-6 tracking-tight"
-            >
+            <motion.h1 className="text-5xl md:text-7xl lg:text-8xl font-black mb-6 tracking-tight">
               <motion.span
-                className="bg-gradient-to-r from-primary-600 via-secondary-600 to-accent-600 bg-clip-text text-transparent"
-                whileHover={{ 
-                  scale: 1.0,
+                className="bg-gradient-to-r from-primary-600 via-secondary-600 to-accent-600 hover:scale-105 bg-clip-text text-transparent transition-all duration-300"
+                whileHover={{
                   filter: "brightness(1.1)",
-                  transition: { duration: 0.3 }
+                  transition: { duration: 0.3 },
                 }}
               >
-                {t('hero.title')}
+                {t("hero.title")}
               </motion.span>
             </motion.h1>
-            
+
             <motion.h2
               initial={{
                 opacity: 0,
                 scale: 0.8,
-                y: 20
+                y: 20,
               }}
               animate={{
                 opacity: 1,
                 scale: 1.0,
-                y: 0
+                y: 0,
               }}
               transition={{
-                duration: 0.8, 
-                delay: 0.25
+                duration: 0.8,
+                delay: 0.25,
               }}
               className="text-4xl md:text-6xl font-bold text-wood-900 mb-6"
               whileHover={{
                 scale: 1.0,
                 filter: "brightness(1.1)",
-                transition: { duration: 0.3 }
+                transition: { duration: 0.3 },
               }}
             >
-              <div className="gradient-text">
-                {t('hero.subtitle')}
-              </div>
+              <div className="gradient-text">{t("hero.subtitle")}</div>
             </motion.h2>
           </motion.div>
 
           {/* Enhanced Subtitle with Better Visual Hierarchy */}
           <motion.div
-            initial={{ opacity: 0, y: 30, scale: 0.80 }}
-            animate={{ opacity: 1, y: 0, scale: 1.0}}
+            initial={{ opacity: 0, y: 30, scale: 0.8 }}
+            animate={{ opacity: 1, y: 0, scale: 1.0 }}
             transition={{ duration: 0.8, delay: 0.75 }}
             className="mb-12"
           >
             <motion.div
               className="flex items-center justify-center gap-3 mb-6"
-              whileHover={{ scale: 1.00 }}
+              whileHover={{ scale: 1.0 }}
             >
               <motion.div
                 animate={{ rotate: [0, 360] }}
@@ -191,7 +204,7 @@ const Hero = () => {
                 <Sparkles className="w-6 h-6 text-secondary-500" />
               </motion.div>
               <p className="text-lg md:text-xl lg:text-2xl text-gray-600 max-w-4xl mx-auto leading-relaxed font-medium">
-                {t('hero.description')}
+                {t("hero.description")}
               </p>
               <motion.div
                 animate={{ rotate: [0, -360] }}
@@ -204,21 +217,21 @@ const Hero = () => {
 
           {/* Enhanced CTA Buttons with Clearer Action Verbs */}
           <motion.div
-            initial={{ opacity: 0, y: 30, scale: 0.80}}
+            initial={{ opacity: 0, y: 30, scale: 0.8 }}
             animate={{ opacity: 1, y: 0, scale: 1.0 }}
             transition={{ duration: 0.8, delay: 1.25 }}
             className="mb-16 flex flex-col sm:flex-row justify-center items-center gap-6"
           >
             {/* Primary CTA - "Start Your Project" */}
             <motion.button
-              whileHover={{ 
-                scale: 1.05, 
+              whileHover={{
+                scale: 1.05,
                 y: -3,
-                boxShadow: "0 15px 30px -5px rgba(59, 130, 246, 0.4)"
+                boxShadow: "0 15px 30px -5px rgba(59, 130, 246, 0.4)",
               }}
               whileTap={{ scale: 0.95 }}
               onClick={scrollToAbout}
-              className="group relative bg-gradient-to-r from-primary-600 to-secondary-600 text-white px-10 py-4 rounded-2xl font-semibold text-lg transition-all duration-300 flex items-center gap-3 shadow-xl hover:shadow-2xl overflow-hidden"
+              className="group relative bg-gradient-to-r from-primary-600 to-secondary-600 text-white px-10 py-4 rounded-2xl font-semibold text-lg transition-all duration-300 flex items-center gap-3 hover:scale-105 shadow-xl hover:shadow-2xl overflow-hidden"
             >
               {/* Animated background overlay */}
               <motion.div
@@ -227,7 +240,7 @@ const Hero = () => {
                 whileHover={{ x: "0%" }}
                 transition={{ duration: 0.3 }}
               />
-              
+
               <motion.div
                 className="relative z-10"
                 animate={{}}
@@ -235,23 +248,23 @@ const Hero = () => {
               >
                 <Rocket className="w-6 h-6" />
               </motion.div>
-              
+
               <span className="relative z-10">Start Your Project</span>
             </motion.button>
 
             {/* Secondary CTA - "Learn More" */}
             <motion.button
-              whileHover={{ 
-                scale: 1.05, 
+              whileHover={{
+                scale: 1.05,
                 y: -3,
-                boxShadow: "0 15px 30px -5px rgba(0, 0, 0, 0.15)"
+                boxShadow: "0 15px 30px -5px rgba(0, 0, 0, 0.15)",
               }}
               whileTap={{ scale: 0.95 }}
               onClick={scrollToAbout}
-              className="group relative bg-white text-primary-600 px-8 py-4 rounded-2xl font-bold text-lg border-2 border-primary-200 transition-all duration-300 flex items-center gap-3 shadow-xl hover:shadow-2xl overflow-hidden tap-target"
+              className="group relative bg-white text-primary-600 px-8 py-4 rounded-2xl font-bold text-lg border-2 border-primary-200 transition-all duration-300 hover:scale-105 flex items-center gap-3 shadow-xl hover:shadow-2xl overflow-hidden tap-target"
             >
-              <span className="relative z-10">{t('hero.learnMore')}</span>
-              
+              <span className="relative z-10">{t("hero.learnMore")}</span>
+
               <motion.div
                 className="relative z-10"
                 animate={{ y: [0, 5, 0] }}
@@ -264,15 +277,15 @@ const Hero = () => {
 
           {/* Enhanced Social Links with Better Hover Effects */}
           <motion.div
-            initial={{ opacity: 0, y: 30, scale: 0.80}}
-            animate={{ opacity: 1, y: 0, scale: 1.0}}
-            transition={{ duration: 0.8, delay: 1.50 }}
+            initial={{ opacity: 0, y: 30, scale: 0.8 }}
+            animate={{ opacity: 1, y: 0, scale: 1.0 }}
+            transition={{ duration: 0.8, delay: 1.5 }}
             className="flex justify-center items-center gap-8"
           >
             <motion.a
-              whileHover={{ 
-                scale: 1.15, 
-                y: -8
+              whileHover={{
+                scale: 1.15,
+                y: -8,
               }}
               whileTap={{ scale: 0.95 }}
               href="https://github.com/Selix764"
@@ -282,17 +295,17 @@ const Hero = () => {
             >
               <motion.div
                 className="absolute inset-0 bg-gradient-to-r from-gray-100 to-gray-200 opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-                initial={{ x: "-100%"}}
-                whileHover={{ x: "0%"}}
+                initial={{ x: "-100%" }}
+                whileHover={{ x: "0%" }}
                 transition={{ duration: 0.3 }}
               />
               <Github className="w-8 h-8 text-gray-700 relative z-10" />
             </motion.a>
-            
+
             <motion.a
-              whileHover={{ 
-                scale: 1.15, 
-                y: -8
+              whileHover={{
+                scale: 1.15,
+                y: -8,
               }}
               whileTap={{ scale: 0.95 }}
               href="https://www.instagram.com/building.dreams.dev"
@@ -308,11 +321,11 @@ const Hero = () => {
               />
               <Instagram className="w-8 h-8 text-gray-700 relative z-10" />
             </motion.a>
-            
+
             <motion.a
-              whileHover={{ 
-                scale: 1.15, 
-                y: -8
+              whileHover={{
+                scale: 1.15,
+                y: -8,
               }}
               whileTap={{ scale: 0.95 }}
               href="mailto:iordachepaul764@gmail.com"
@@ -332,18 +345,18 @@ const Hero = () => {
 
       {/* Enhanced Scroll Indicator */}
       <motion.div
-        initial={{ opacity: 0 , scale: 0.80}}
-        animate={{ opacity: 1 , scale: 1.0}}
+        initial={{ opacity: 0, scale: 0.8 }}
+        animate={{ opacity: 1, scale: 1.0 }}
         transition={{ duration: 0.8, delay: 2.0 }}
         className="absolute bottom-8 left-1/2 transform -translate-x-1/2"
       >
         <motion.button
           onClick={scrollToAbout}
           className="group text-gray-600 hover:text-gray-800 transition-colors p-4 rounded-full hover:bg-white/70 backdrop-blur-sm border border-gray-200/50 tap-target"
-          whileHover={{ 
+          whileHover={{
             y: 8,
             scale: 1.1,
-            boxShadow: "0 15px 30px rgba(0, 0, 0, 0.15)"
+            boxShadow: "0 15px 30px rgba(0, 0, 0, 0.15)",
           }}
         >
           <motion.div
@@ -355,7 +368,7 @@ const Hero = () => {
         </motion.button>
       </motion.div>
     </section>
-  )
-}
+  );
+};
 
-export default Hero 
+export default Hero;

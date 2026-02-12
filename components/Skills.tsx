@@ -28,16 +28,6 @@ const Skills = () => {
       icon: <Smartphone className="w-8 h-8" />,
       skills: ['Responsive Design', 'Modern UI/UX', 'Component Design', 'Mobile-First', 'Performance']
     },
-    {
-      title: t('skills.categories.business'),
-      icon: <Globe className="w-8 h-8" />,
-      skills: ['Client Communication', 'Project Management', 'Freelance Pitching', 'Pricing Strategy', 'Lead Generation']
-    },
-    {
-      title: t('skills.categories.payments'),
-      icon: <Zap className="w-8 h-8" />,
-      skills: ['ING Banking', 'Crypto (USDT/BTC)', 'Freelance Payments', 'Financial Planning']
-    }
   ]
 
   return (
@@ -58,7 +48,7 @@ const Skills = () => {
           </p>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-2 gap-8">
           {skillCategories.map((category, index) => (
             <motion.div
               key={category.title}
